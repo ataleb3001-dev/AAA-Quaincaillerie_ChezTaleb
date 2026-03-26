@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quincaillerie Générale Chez Taleb | Bouira</title>
+    <meta name="description" content="Quincaillerie Générale Chez Taleb à Bouira. Matériaux de construction, plomberie et outillage.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#accueil" class="logo">
+                <i class="fa-solid fa-screwdriver-wrench"></i> Chez Taleb
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Nos Services</a></li>
+                <li><a href="#produits" class="nav-link">Produits</a></li>
+                <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="tel:+213792691426" class="btn btn-primary nav-btn">
+                    <i class="fa-solid fa-phone"></i> Appeler
+                </a>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Ouvrir le menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="accueil" class="hero">
+        <div class="hero-bg">
+            <!-- Background Image Pattern Overlay -->
+        </div>
+        <div class="container hero-content">
+            <span class="badge">Bouira, Algérie</span>
+            <h1>Quincaillerie Générale<br><span class="highlight">Chez Taleb</span></h1>
+            <p>Votre partenaire de confiance pour tous vos travaux. Vente de matériaux de construction, outillage professionnel et équipements de plomberie de haute qualité.</p>
+            <div class="hero-buttons">
+                <a href="tel:+213792691426" class="btn btn-accent btn-large pulse-animation">
+                    <i class="fa-solid fa-phone"></i> Appeler le magasin
+                </a>
+                <a href="#services" class="btn btn-outline btn-large">
+                    Découvrir plus <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+            
+        <!-- Information cards overlapping hero and next section -->
+        <div class="quick-info-grid">
+                <div class="quick-info-card">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <div>
+                        <h3>Disponibilité</h3>
+                        <p>Stock important garanti</p>
+                    </div>
+                </div>
+                <div class="quick-info-card">
+                    <i class="fa-solid fa-medal"></i>
+                    <div>
+                        <h3>Qualité</h3>
+                        <p>Les meilleurs matériaux</p>
+                    </div>
+                </div>
+                <div class="quick-info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h3>Proximité</h3>
+                        <p>Situé à Bouira</p>
+                    </div>
+                </div>
+            </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos <span>Spécialités</span></h2>
+                <p>Découvrez ce que nous vous proposons pour faire avancer vos projets.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-trowel-bricks"></i>
+                    </div>
+                    <h3>Matériaux de Construction</h3>
+                    <p>Ciment, briques, sable, ferraillage... Tout le nécessaire pour le gros œuvre de vos chantiers.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-faucet-drip"></i>
+                    </div>
+                    <h3>Plomberie & Sanitaire</h3>
+                    <p>Tuyauterie, robinetterie, chauffe-eaux et accessoires pour tous vos travaux de plomberie.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-hammer"></i>
+                    </div>
+                    <h3>Outillage & Équipement</h3>
+                    <p>Perceuses, scies, visserie et outils à main pour les professionnels et les particuliers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products / Webshop Section -->
+    <section id="produits" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Boutique en <span>Ligne</span></h2>
+                <p>Achetez nos meilleurs produits directement et récupérez-les facilement.</p>
+            </div>
+
+            <div class="products-filter">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="outils">Outillage</button>
+                <button class="filter-btn" data-filter="plomberie">Plomberie</button>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="outils">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Perceuse visseuse">
+                        <span class="product-badge">En Stock</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Perceuse Visseuse Sans Fil</h3>
+                        <p class="product-price">Demander le prix</p>
+                        <a href="https://wa.me/213000000000?text=Bonjour,%20je%20suis%20intéressé%20par%20la%20Perceuse%20Visseuse%20Sans%20Fil." target="_blank" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Commander
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="outils">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1540103711724-c1abce180e92?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Outils manuels">
+                    </div>
+                    <div class="product-content">
+                        <h3>Ensemble clés et pinces</h3>
+                        <p class="product-price">Demander le prix</p>
+                        <a href="https://wa.me/213000000000?text=Bonjour,%20je%20suis%20intéressé%20par%20l'Ensemble%20clés%20et%20pinces." target="_blank" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Commander
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="plomberie">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Robinetterie">
+                        <span class="product-badge">Promo</span>
+                    </div>
+                    <div class="product-content">
+                        <h3>Robinet Mitigeur Premium</h3>
+                        <p class="product-price">Demander le prix</p>
+                        <a href="https://wa.me/213000000000?text=Bonjour,%20je%20suis%20intéressé%20par%20le%20Robinet%20Mitigeur%20Premium." target="_blank" class="btn btn-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Commander
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 2rem;">
+                <p>Vous cherchez un autre produit ? <br><br>
+                    <a href="tel:+213792691426" class="btn btn-primary">Appelez-nous au 07 92 69 14 26</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerie" class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Notre <span>Galerie</span></h2>
+                <p>Aperçu de nos produits, de notre magasin et de nos réalisations.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item item-large">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Matériaux de construction">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Outils">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Electricité">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1588665306660-f6aa9115b800?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Quincaillerie">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fa-solid fa-screwdriver-wrench"></i> Chez Taleb
+                    </a>
+                    <p>La référence en quincaillerie générale, matériaux de construction, et plomberie à Bouira. Qualité, proximité et disponibilité.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contactez-nous</h3>
+                    <ul>
+                        <li><i class="fa-solid fa-location-dot"></i> Bouira, Algérie</li>
+                        <li><i class="fa-solid fa-phone"></i> 07 92 69 14 26</li>   <!-- Numéro à modifier -->
+                        <li><i class="fa-solid fa-envelope"></i> djameltaleb2015@gmail.com</li>
+                        <li><i class="fa-solid fa-clock"></i> Samedi - Jeudi : 07:30 - 18:00<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vendredi : Fermé</li>
+                    </ul>
+                </div>
+
+                <div class="footer-map">
+                    <h3>Notre Adresse</h3>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12794.136!2d3.8896501!3d36.3812269!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128c2f4726dda0ad%3A0xbb00830cb9d3cc76!2sQuincaillerie%20G%C3%A9n%C3%A9rale%20Chez%20Taleb!5e0!3m2!1sfr!2sdz" width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <a href="https://www.google.com/maps/place/Quincaillerie+Générale+Chez+Taleb/@36.3812269,3.8870752,17z/data=!3m1!4b1!4m6!3m5!1s0x128c2f4726dda0ad:0xbb00830cb9d3cc76!8m2!3d36.3812269!4d3.8896501!16s%2Fg%2F11h0t4jh55?entry=ttu&amp;g_ep=EgoyMDI2MDMyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">Ouvrir dans Google Maps <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Quincaillerie Générale Chez Taleb. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox for Gallery (Simple modal managed by JS) -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="img01">
+    </div>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
